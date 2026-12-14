@@ -1,0 +1,382 @@
+@charset "ISO-8859-1";
+
+/* Common Page Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button, input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* Input Fields */
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #172554;
+    color: white;
+}
+
+/* Login Options */
+.login-options {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.login-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #172554;
+}
+
+/* Registration Link */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Login Form */
+.form-container {
+    width: 380px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h1 {
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.form-container input[type="text"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.form-container input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Success Page */
+.success-container {
+    width: 450px;
+    margin: 100px auto;
+    padding: 35px;
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.success-container h1 {
+    color: #16a34a;
+}
+
+.success-message {
+    font-size: 16px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+/* Customer Dashboard */
+.dashboard-container {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 40px;
+    background-color: white;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container h1 {
+    color: #2563eb;
+    margin-bottom: 25px;
+}
+
+.dashboard-container h2 {
+    color: #334155;
+    margin-bottom: 35px;
+}
+
+.dashboard-menu {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.dashboard-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.dashboard-btn:hover {
+    background-color: #172554;
+}
+
+.logout-btn {
+    background-color: #dc2626;
+}
+
+.logout-btn:hover {
+    background-color: #991b1b;
+}
+
+/* Buy Product Page */
+.buy-container {
+    width: 450px;
+    max-width: 100%;
+    margin: 40px auto;
+}
+
+.customer-welcome {
+    text-align: center;
+    color: #2563eb;
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.buy-container input[readonly] {
+    background-color: #f1f5f9;
+    color: #475569;
+    cursor: not-allowed;
+}
+
+/* Payment Details Page */
+.payment-container {
+    width: 450px;
+    max-width: 100%;
+    margin: 40px auto;
+}
+
+.payment-container input[readonly] {
+    background-color: #f1f5f9;
+    color: #475569;
+    cursor: not-allowed;
+}
+
+.payment-container input[name="bill"] {
+    background-color: #ecfdf5;
+    color: #15803d;
+    font-weight: bold;
+    font-size: 17px;
+    border: 1px solid #86efac;
+}
+
+/* Confirm Payment Page */
+.payment-container h1 {
+    text-align: center;
+    color: #172554;
+}
+
+.payment-container input[name="bill"] {
+    background-color: #ecfdf5;
+    color: #15803d;
+    font-weight: bold;
+    font-size: 17px;
+    border: 1px solid #86efac;
+}
+
+.payment-container input[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Payment Success Page */
+.success-container h3 {
+    color: #15803d;
+    margin-bottom: 25px;
+}
+
+.success-container h1 {
+    color: #16a34a;
+}
+
+/* View All Products Page */
+.products-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.products-container h1 {
+    margin-bottom: 25px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.product-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.product-card h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.product-card p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.product-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.product-actions a {
+    flex: 1;
+    text-align: center;
+}
+/* Confirm Payment Page */
+
+.payment-container {
+    width: 550px;
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.payment-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.payment-row {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.payment-row label {
+    font-weight: bold;
+    margin: 0;
+}
+
+.payment-row input {
+    width: 100%;
+    background-color: #f1f5f9;
+    color: #475569;
+}
+
+.payment-row input[name="bill"] {
+    background-color: #ecfdf5;
+    color: #15803d;
+    font-weight: bold;
+    border: 1px solid #86efac;
+}
+
+.payment-container input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+}
